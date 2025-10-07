@@ -14,13 +14,11 @@ class Fastgrep < Formula
   end
 
   test do
-    # Create a test Python file
     (testpath/"test.py").write <<~EOS
       def hello():
           return "world"
     EOS
 
-    # Test searching for a function definition
     output = shell_output("#{bin}/fastgrep -d hello -p #{testpath}/test.py")
     assert_match "hello", output
   end
