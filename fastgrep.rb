@@ -2,7 +2,7 @@ class Fastgrep < Formula
   desc "AST-aware grep for code - search for specific syntactic elements"
   homepage "https://github.com/mmc102/fastgrep"
   url "https://github.com/mmc102/fastgrep/archive/refs/tags/v0.1.0.0.tar.gz"
-  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  sha256 "a95efb7b508d4aac0c1760169f606c8c40e65a4b291aa7f386a0175ccdc2ba5a"
   license "BSD-3-Clause"
 
   depends_on "cabal-install" => :build
