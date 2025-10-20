@@ -1,7 +1,7 @@
 class Fastgrep < Formula
   desc "AST-aware grep for code - search for specific syntactic elements"
   homepage "https://github.com/mmc102/fastgrep"
-  url "https://github.com/mmc102/fastgrep/archive/refs/tags/v0.1.0.0.tar.gz"
+  url "https://github.com/mmc102/fastgrep/archive/refs/tags/v0.2.0.0.tar.gz"
   sha256 "a95efb7b508d4aac0c1760169f606c8c40e65a4b291aa7f386a0175ccdc2ba5a"
   license "BSD-3-Clause"
 
